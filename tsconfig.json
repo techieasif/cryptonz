@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/config" },
+    { "path": "packages/exchange-connectors" },
+    { "path": "packages/price-feed" },
+    { "path": "packages/opportunity-detector" },
+    { "path": "packages/execution-engine" },
+    { "path": "packages/risk-manager" },
+    { "path": "packages/data-layer" },
+    { "path": "packages/monitoring" },
+    { "path": "apps/bot" }
+  ]
+}

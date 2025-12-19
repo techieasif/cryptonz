@@ -1,0 +1,28 @@
+{
+  "name": "@cryptonz/bot",
+  "version": "0.1.0",
+  "description": "Crypto arbitrage bot main application",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@cryptonz/config": "workspace:*",
+    "@cryptonz/core": "workspace:*",
+    "@cryptonz/exchange-connectors": "workspace:*",
+    "@cryptonz/price-feed": "workspace:*",
+    "@cryptonz/opportunity-detector": "workspace:*",
+    "@cryptonz/risk-manager": "workspace:*",
+    "@cryptonz/execution-engine": "workspace:*",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2"
+  }
+}

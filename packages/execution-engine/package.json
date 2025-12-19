@@ -1,0 +1,31 @@
+{
+  "name": "@cryptonz/execution-engine",
+  "version": "0.1.0",
+  "description": "Trade execution engine for cryptonz arbitrage bot",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@cryptonz/core": "workspace:*",
+    "@cryptonz/exchange-connectors": "workspace:*",
+    "@cryptonz/opportunity-detector": "workspace:*",
+    "@cryptonz/risk-manager": "workspace:*",
+    "decimal.js": "^10.4.3",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2"
+  }
+}

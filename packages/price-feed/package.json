@@ -1,0 +1,29 @@
+{
+  "name": "@cryptonz/price-feed",
+  "version": "0.1.0",
+  "description": "Multi-exchange price aggregator for cryptonz arbitrage bot",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@cryptonz/core": "workspace:*",
+    "@cryptonz/exchange-connectors": "workspace:*",
+    "eventemitter3": "^5.0.1",
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2"
+  }
+}
